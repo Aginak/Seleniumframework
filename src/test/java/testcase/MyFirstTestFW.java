@@ -17,7 +17,7 @@ public class MyFirstTestFW extends BaseTest {
 		driver.findElement(By.xpath(loc.getProperty("next_button"))).click();
 		Thread.sleep(6000);
 		driver.findElement(By.id(loc.getProperty("password"))).sendKeys(password);
-		Thread.sleep(3000);
+		//Thread.sleep(3000);
 		//driver.findElement(By.id(loc.getProperty("next_button_afterpassword"))).click();
 		
 
